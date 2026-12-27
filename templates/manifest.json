@@ -106,5 +106,14 @@
     "catid": 1,
     "filename": "STMWaterTankLevel.typ",
     "enabled": true
+  },
+  {
+    "dtid": 27,
+    "name": "STM Repeater Node",
+    "hw": 2.0,
+    "minfw": "1.7",
+    "catid": 7,
+    "filename": "STMRepeaterNode.typ",
+    "enabled": true
   }
 ]
