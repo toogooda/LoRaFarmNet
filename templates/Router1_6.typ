@@ -279,6 +279,7 @@
 <hval1>0.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
+<hicon>f011</hicon>
 </highlight>
 <highlight>
 <hname>HB</hname>
@@ -287,6 +288,7 @@
 <hval1>1.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
+<hicon>f21e</hicon>
 </highlight>
 </entity>
 </sensorvalue>

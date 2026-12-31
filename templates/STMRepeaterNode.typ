@@ -296,6 +296,7 @@
 <hval1>0.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
+<hicon>f011</hicon>
 </highlight>
 <highlight>
 <hname>HB</hname>
@@ -304,6 +305,7 @@
 <hval1>1.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
+<hicon>f21e</hicon>
 </highlight>
 <highlight>
 <hname>WDT</hname>
@@ -312,14 +314,16 @@
 <hval1>13.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
+<hicon>f6d3</hicon>
 </highlight>
 <highlight>
-<hname>Pin</hname>
+<hname>RST</hname>
 <htest>3</htest>
 <hhighlight>2</hhighlight>
 <hval1>14.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
+<hicon>f021</hicon>
 </highlight>
 <highlight>
 <hname>Soft</hname>
@@ -328,6 +332,7 @@
 <hval1>15.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
+<hicon>f2db</hicon>
 </highlight>
 </entity>
 </sensorvalue>
