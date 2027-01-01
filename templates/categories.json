@@ -2,7 +2,7 @@
   {
     "id": 0,
     "name": "Custom",
-    "icon": "3f",
+    "icon": "mdi:puzzle-outline",
     "order": 0,
     "viewType": "Mini",
     "isMini": true
@@ -10,7 +10,7 @@
   {
     "id": 1,
     "name": "Water Tank Level",
-    "icon": "f773",
+    "icon": "mdi:waves",
     "order": 3,
     "viewType": "Full",
     "isMini": false
@@ -18,7 +18,7 @@
   {
     "id": 2,
     "name": "Victron Smart Solar",
-    "icon": "f0e7",
+    "icon": "mdi:solar-power-variant",
     "order": 2,
     "viewType": "Full",
     "isMini": false
@@ -26,7 +26,7 @@
   {
     "id": 3,
     "name": "Remote PIR",
-    "icon": "f06e",
+    "icon": "mdi:motion-sensor",
     "order": 0,
     "viewType": "Mini",
     "isMini": true
@@ -34,7 +34,7 @@
   {
     "id": 4,
     "name": "Gate Controller",
-    "icon": "f52b",
+    "icon": "mdi:gate",
     "order": 4,
     "viewType": "Mini",
     "isMini": true
@@ -42,7 +42,7 @@
   {
     "id": 5,
     "name": "Electric Fence Tester",
-    "icon": "f0e7",
+    "icon": "mdi:fence-electric",
     "order": 5,
     "viewType": "Mini",
     "isMini": true
@@ -50,7 +50,7 @@
   {
     "id": 6,
     "name": "SOS device",
-    "icon": "f0e7",
+    "icon": "mdi:alarm-light",
     "order": 6,
     "viewType": "Mini",
     "isMini": true
@@ -58,7 +58,7 @@
   {
     "id": 7,
     "name": "Repeater",
-    "icon": "f012",
+    "icon": "mdi:radio-tower",
     "order": 9,
     "viewType": "Mini",
     "isMini": true
@@ -66,7 +66,7 @@
   {
     "id": 8,
     "name": "Water Flow Controller",
-    "icon": "f043",
+    "icon": "mdi:water-pump",
     "order": 8,
     "viewType": "Mini",
     "isMini": true
@@ -74,7 +74,7 @@
   {
     "id": 9,
     "name": "Remote Door",
-    "icon": "f52a",
+    "icon": "mdi:door-closed",
     "order": 2,
     "viewType": "Mini",
     "isMini": true

@@ -3,18 +3,21 @@
 <dtid>0</dtid>
 <dtcat>0</dtcat>
 <dthw>1.0</dthw>
-<minfw>0</minfw>
+<minfw>1.12.0</minfw>
 </header>
 <sensorvalue>
 <port>NR</port>
 <entity>
 <eorder>11</eorder>
 <ename>Noise Ratio</ename>
-<eicon>e012</eicon>
-<euom>dBm</euom>
+<eicon>mdi:waveform</eicon>
+<euom>dB</euom>
 <showstatus>0</showstatus>
 <mqttcat>signal_strength</mqttcat>
 <sendavedelta>0</sendavedelta>
+<mqttdiag>1</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -30,11 +33,14 @@
 <entity>
 <eorder>10</eorder>
 <ename>RSSI</ename>
-<eicon>f09e</eicon>
+<eicon>mdi:signal</eicon>
 <euom>dBm</euom>
 <showstatus>0</showstatus>
 <mqttcat>signal_strength</mqttcat>
 <sendavedelta>0</sendavedelta>
+<mqttdiag>1</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -59,11 +65,14 @@
 <entity>
 <eorder>1</eorder>
 <ename>Internal Voltage</ename>
-<eicon>f241</eicon>
+<eicon>mdi:battery-charging-medium</eicon>
 <euom>V</euom>
 <showstatus>0</showstatus>
-<mqttcat>battery</mqttcat>
+<mqttcat>voltage</mqttcat>
 <sendavedelta>0</sendavedelta>
+<mqttdiag>0</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>2</mqttdp>
 <translation>
 <ttype>9</ttype>
 <tvisible>1</tvisible>
@@ -79,11 +88,14 @@
 <entity>
 <eorder>5</eorder>
 <ename>Message #</ename>
-<eicon>f27a</eicon>
+<eicon>mdi:counter</eicon>
 <euom></euom>
 <showstatus>0</showstatus>
 <mqttcat></mqttcat>
 <sendavedelta>0</sendavedelta>
+<mqttdiag>1</mqttdiag>
+<mqttsc>total_increasing</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>

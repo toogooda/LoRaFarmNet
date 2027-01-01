@@ -3,17 +3,20 @@
 <dtid>4</dtid>
 <dtcat>4</dtcat>
 <dthw>8.0</dthw>
-<minfw>0</minfw>
+<minfw>1.12.0</minfw>
 </header>
 <sensorvalue>
 <port>FR</port>
 <entity>
 <eorder>7</eorder>
 <ename>Last Remote </ename>
-<eicon>f10a</eicon>
+<eicon>mdi:remote</eicon>
 <euom></euom>
 <showstatus>0</showstatus>
 <mqttcat></mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -29,10 +32,13 @@
 <entity>
 <eorder>11</eorder>
 <ename>Noise Ratio</ename>
-<eicon>f519</eicon>
-<euom>dBm</euom>
+<eicon>mdi:waveform</eicon>
+<euom>dB</euom>
 <showstatus>0</showstatus>
 <mqttcat>signal_strength</mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -48,10 +54,13 @@
 <entity>
 <eorder>10</eorder>
 <ename>RSSI</ename>
-<eicon>f09e</eicon>
+<eicon>mdi:signal</eicon>
 <euom>dBm</euom>
 <showstatus>0</showstatus>
 <mqttcat>signal_strength</mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -111,10 +120,13 @@
 <entity>
 <eorder>4</eorder>
 <ename>Solar Amps</ename>
-<eicon>f0e7</eicon>
+<eicon>mdi:current-dc</eicon>
 <euom>A</euom>
 <showstatus>0</showstatus>
-<mqttcat></mqttcat>
+<mqttcat>current</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>2</mqttdp>
 <translation>
 <ttype>9</ttype>
 <tvisible>1</tvisible>
@@ -130,10 +142,13 @@
 <entity>
 <eorder>3</eorder>
 <ename>Solar Voltage</ename>
-<eicon>f5ba</eicon>
+<eicon>mdi:solar-panel</eicon>
 <euom>V</euom>
 <showstatus>0</showstatus>
-<mqttcat></mqttcat>
+<mqttcat>voltage</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>2</mqttdp>
 <translation>
 <ttype>9</ttype>
 <tvisible>1</tvisible>
@@ -149,10 +164,13 @@
 <entity>
 <eorder>2</eorder>
 <ename>Battery Voltage</ename>
-<eicon>f5df</eicon>
+<eicon>mdi:car-battery</eicon>
 <euom>V</euom>
 <showstatus>0</showstatus>
 <mqttcat>voltage</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>2</mqttdp>
 <translation>
 <ttype>9</ttype>
 <tvisible>1</tvisible>
@@ -168,10 +186,13 @@
 <entity>
 <eorder>1</eorder>
 <ename>Gate Status</ename>
-<eicon>f52b</eicon>
+<eicon>mdi:gate</eicon>
 <euom></euom>
 <showstatus>1</showstatus>
 <mqttcat></mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc></mqttsc>
+<mqttdp>-1</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -187,6 +208,7 @@
 <hval1>2.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
+<hicon>mdi:gate-arrow-right</hicon>
 </highlight>
 <highlight>
 <hname>Open</hname>
@@ -195,6 +217,7 @@
 <hval1>3.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
+<hicon>mdi:gate-open</hicon>
 </highlight>
 <highlight>
 <hname>Closing</hname>
@@ -203,6 +226,7 @@
 <hval1>0.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
+<hicon>mdi:gate-arrow-left</hicon>
 </highlight>
 <highlight>
 <hname>Closed</hname>
@@ -211,6 +235,7 @@
 <hval1>1.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
+<hicon>mdi:gate</hicon>
 </highlight>
 </entity>
 </sensorvalue>
@@ -219,10 +244,13 @@
 <entity>
 <eorder>6</eorder>
 <ename>Message Reason</ename>
-<eicon>f071</eicon>
+<eicon>mdi:bell-outline</eicon>
 <euom></euom>
 <showstatus>1</showstatus>
 <mqttcat></mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc></mqttsc>
+<mqttdp>-1</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -238,7 +266,7 @@
 <hval1>0.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
-<hicon>f21e</hicon>
+<hicon>mdi:heart-pulse</hicon>
 </highlight>
 <highlight>
 <hname>Btn</hname>
@@ -247,7 +275,7 @@
 <hval1>1.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
-<hicon>f25a</hicon>
+<hicon>mdi:gesture-tap-button</hicon>
 </highlight>
 <highlight>
 <hname>Fob</hname>
@@ -256,7 +284,7 @@
 <hval1>2.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
-<hicon>f084</hicon>
+<hicon>mdi:key-wireless</hicon>
 </highlight>
 <highlight>
 <hname>LoRa</hname>
@@ -265,7 +293,7 @@
 <hval1>3.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
-<hicon>f519</hicon>
+<hicon>mdi:broadcast</hicon>
 </highlight>
 <highlight>
 <hname>BT</hname>
@@ -274,7 +302,7 @@
 <hval1>4.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
-<hicon>f3cd</hicon>
+<hicon>mdi:bluetooth</hicon>
 </highlight>
 <highlight>
 <hname>Shd</hname>
@@ -283,7 +311,7 @@
 <hval1>5.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
-<hicon>f017</hicon>
+<hicon>mdi:clock-outline</hicon>
 </highlight>
 <highlight>
 <hname>Stp</hname>
@@ -292,7 +320,7 @@
 <hval1>6.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
-<hicon>f28d</hicon>
+<hicon>mdi:stop-circle-outline</hicon>
 </highlight>
 </entity>
 </sensorvalue>
@@ -301,10 +329,13 @@
 <entity>
 <eorder>5</eorder>
 <ename>Message ID</ename>
-<eicon>f27a</eicon>
+<eicon>mdi:counter</eicon>
 <euom></euom>
 <showstatus>0</showstatus>
 <mqttcat></mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc>total_increasing</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
