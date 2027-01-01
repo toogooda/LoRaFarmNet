@@ -356,7 +356,7 @@
 <port>NR</port>
 <entity>
 <eorder>11</eorder>
-<ename>Noise Ratio</ename>
+<ename>SNR</ename>
 <eicon>mdi:waveform</eicon>
 <euom>dB</euom>
 <showstatus>0</showstatus>
