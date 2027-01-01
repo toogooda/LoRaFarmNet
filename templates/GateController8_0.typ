@@ -31,7 +31,7 @@
 <port>NR</port>
 <entity>
 <eorder>11</eorder>
-<ename>Noise Ratio</ename>
+<ename>SNR</ename>
 <eicon>mdi:waveform</eicon>
 <euom>dB</euom>
 <showstatus>0</showstatus>
@@ -328,7 +328,7 @@
 <port>MI</port>
 <entity>
 <eorder>5</eorder>
-<ename>Message ID</ename>
+<ename>Message #</ename>
 <eicon>mdi:counter</eicon>
 <euom></euom>
 <showstatus>0</showstatus>

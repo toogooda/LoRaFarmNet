@@ -321,5 +321,25 @@
 </sensorvalue>
 <sensorvalue>
 <port>MI</port>
+<entity>
+<eorder>8</eorder>
+<ename>Message #</ename>
+<eicon>mdi:counter</eicon>
+<euom></euom>
+<showstatus>0</showstatus>
+<mqttcat></mqttcat>
+<sendavedelta>0</sendavedelta>
+<mqttdiag>1</mqttdiag>
+<mqttsc>total_increasing</mqttsc>
+<mqttdp>0</mqttdp>
+<translation>
+<ttype>7</ttype>
+<tvisible>1</tvisible>
+<tchangeable>1</tchangeable>
+<tname>min0</tname>
+<tvalfrom>0.00</tvalfrom>
+<tvalto>0.00</tvalto>
+</translation>
+</entity>
 </sensorvalue>
 </template>
