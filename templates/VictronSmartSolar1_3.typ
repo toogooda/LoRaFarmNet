@@ -3,17 +3,20 @@
 <dtid>2</dtid>
 <dtcat>2</dtcat>
 <dthw>1.3</dthw>
-<minfw>0</minfw>
+<minfw>1.12.0</minfw>
 </header>
 <sensorvalue>
 <port>NR</port>
 <entity>
 <eorder>11</eorder>
 <ename>Signal to Noise</ename>
-<eicon>e012</eicon>
-<euom></euom>
+<eicon>mdi:waveform</eicon>
+<euom>dB</euom>
 <showstatus>0</showstatus>
 <mqttcat>signal_strength</mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -53,10 +56,13 @@
 <entity>
 <eorder>10</eorder>
 <ename>RSSI</ename>
-<eicon>f09e</eicon>
+<eicon>mdi:signal</eicon>
 <euom>dBm</euom>
 <showstatus>0</showstatus>
 <mqttcat>signal_strength</mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -110,10 +116,13 @@
 <entity>
 <eorder>12</eorder>
 <ename>Uptime</ename>
-<eicon>f011</eicon>
-<euom>days</euom>
+<eicon>mdi:timer-outline</eicon>
+<euom>d</euom>
 <showstatus>0</showstatus>
-<mqttcat></mqttcat>
+<mqttcat>duration</mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc>total_increasing</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -129,10 +138,13 @@
 <entity>
 <eorder>12</eorder>
 <ename>Max Power Yesterday</ename>
-<eicon>e098</eicon>
+<eicon>mdi:flash-outline</eicon>
 <euom>W</euom>
 <showstatus>0</showstatus>
 <mqttcat>power</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -148,10 +160,13 @@
 <entity>
 <eorder>7</eorder>
 <ename>Yield Yesterday</ename>
-<eicon>f272</eicon>
+<eicon>mdi:calendar-minus</eicon>
 <euom>Wh</euom>
 <showstatus>0</showstatus>
 <mqttcat>energy</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>total</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>4</ttype>
 <tvisible>1</tvisible>
@@ -167,10 +182,13 @@
 <entity>
 <eorder>12</eorder>
 <ename>Max Power Today</ename>
-<eicon>e098</eicon>
+<eicon>mdi:flash-outline</eicon>
 <euom>W</euom>
 <showstatus>0</showstatus>
 <mqttcat>power</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -186,10 +204,13 @@
 <entity>
 <eorder>6</eorder>
 <ename>Yield Today</ename>
-<eicon>f783</eicon>
+<eicon>mdi:calendar-today</eicon>
 <euom>Wh</euom>
 <showstatus>0</showstatus>
 <mqttcat>energy</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>total_increasing</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>4</ttype>
 <tvisible>1</tvisible>
@@ -205,10 +226,13 @@
 <entity>
 <eorder>8</eorder>
 <ename>Solar Total</ename>
-<eicon>f185</eicon>
+<eicon>mdi:sigma</eicon>
 <euom>kWh</euom>
 <showstatus>0</showstatus>
 <mqttcat>energy</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>total_increasing</mqttsc>
+<mqttdp>2</mqttdp>
 <translation>
 <ttype>9</ttype>
 <tvisible>1</tvisible>
@@ -224,10 +248,13 @@
 <entity>
 <eorder>3</eorder>
 <ename>Load Current</ename>
-<eicon>f0e7</eicon>
+<eicon>mdi:current-dc</eicon>
 <euom>A</euom>
 <showstatus>0</showstatus>
 <mqttcat>current</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>2</mqttdp>
 <translation>
 <ttype>9</ttype>
 <tvisible>1</tvisible>
@@ -251,10 +278,13 @@
 <entity>
 <eorder>2</eorder>
 <ename>Load Status</ename>
-<eicon>f204</eicon>
+<eicon>mdi:power-plug</eicon>
 <euom></euom>
 <showstatus>1</showstatus>
 <mqttcat></mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc></mqttsc>
+<mqttdp>-1</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -286,10 +316,13 @@
 <entity>
 <eorder>12</eorder>
 <ename>Error Code</ename>
-<eicon>f071</eicon>
+<eicon>mdi:alert-circle-outline</eicon>
 <euom></euom>
 <showstatus>1</showstatus>
 <mqttcat></mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc></mqttsc>
+<mqttdp>-1</mqttdp>
 <highlight>
 <hname>No Errors</hname>
 <htest>3</htest>
@@ -348,10 +381,13 @@
 <entity>
 <eorder>12</eorder>
 <ename>MQTT Mode</ename>
-<eicon>f074</eicon>
+<eicon>mdi:state-machine</eicon>
 <euom></euom>
 <showstatus>1</showstatus>
 <mqttcat></mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc></mqttsc>
+<mqttdp>-1</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -391,10 +427,13 @@
 <entity>
 <eorder>5</eorder>
 <ename>Solar Power</ename>
-<eicon>f6c4</eicon>
+<eicon>mdi:solar-power</eicon>
 <euom>W</euom>
 <showstatus>0</showstatus>
 <mqttcat>power</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>1</mqttdp>
 <translation>
 <ttype>9</ttype>
 <tvisible>1</tvisible>
@@ -410,10 +449,13 @@
 <entity>
 <eorder>4</eorder>
 <ename>Solar Voltage</ename>
-<eicon>f5ba</eicon>
+<eicon>mdi:solar-panel</eicon>
 <euom>V</euom>
 <showstatus>0</showstatus>
 <mqttcat>voltage</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>2</mqttdp>
 <translation>
 <ttype>9</ttype>
 <tvisible>1</tvisible>
@@ -461,10 +503,13 @@
 <entity>
 <eorder>12</eorder>
 <ename>Solar Current</ename>
-<eicon>f0e7</eicon>
+<eicon>mdi:current-dc</eicon>
 <euom>A</euom>
 <showstatus>0</showstatus>
 <mqttcat>current</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>2</mqttdp>
 <translation>
 <ttype>11</ttype>
 <tvisible>1</tvisible>
@@ -512,10 +557,13 @@
 <entity>
 <eorder>1</eorder>
 <ename>Battery Voltage</ename>
-<eicon>f5df</eicon>
+<eicon>mdi:car-battery</eicon>
 <euom>V</euom>
 <showstatus>0</showstatus>
 <mqttcat>voltage</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>2</mqttdp>
 <translation>
 <ttype>9</ttype>
 <tvisible>1</tvisible>
@@ -561,10 +609,13 @@
 <entity>
 <eorder>12</eorder>
 <ename>NodeVoltage</ename>
-<eicon>f011</eicon>
+<eicon>mdi:battery-charging-medium</eicon>
 <euom>V</euom>
 <showstatus>0</showstatus>
 <mqttcat>voltage</mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>2</mqttdp>
 <translation>
 <ttype>4</ttype>
 <tvisible>1</tvisible>
@@ -610,12 +661,15 @@
 <sensorvalue>
 <port>IH</port>
 <entity>
-<eorder>5</eorder>
+<eorder>12</eorder>
 <ename>Humidity</ename>
-<eicon>f043</eicon>
+<eicon>mdi:water-percent</eicon>
 <euom>%</euom>
 <showstatus>0</showstatus>
 <mqttcat>humidity</mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>1</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -639,10 +693,13 @@
 <entity>
 <eorder>12</eorder>
 <ename>Temp</ename>
-<eicon>f2c8</eicon>
+<eicon>mdi:thermometer</eicon>
 <euom>°C</euom>
 <showstatus>0</showstatus>
 <mqttcat>temperature</mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc>measurement</mqttsc>
+<mqttdp>1</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -658,10 +715,13 @@
 <entity>
 <eorder>12</eorder>
 <ename>Message Reason</ename>
-<eicon>f0f3</eicon>
+<eicon>mdi:bell-outline</eicon>
 <euom></euom>
 <showstatus>1</showstatus>
-<mqttcat>Ignore</mqttcat>
+<mqttcat></mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc></mqttsc>
+<mqttdp>-1</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -677,7 +737,7 @@
 <hval1>0.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
-<hicon>f011</hicon>
+<hicon>mdi:power</hicon>
 </highlight>
 <highlight>
 <hname>HB</hname>
@@ -686,7 +746,7 @@
 <hval1>1.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
-<hicon>f21e</hicon>
+<hicon>mdi:heart-pulse</hicon>
 </highlight>
 <highlight>
 <hname>Btn</hname>
@@ -695,7 +755,7 @@
 <hval1>2.00</hval1>
 <hval2>0.00</hval2>
 <hsound>0</hsound>
-<hicon>f25a</hicon>
+<hicon>mdi:gesture-tap-button</hicon>
 </highlight>
 </entity>
 </sensorvalue>
@@ -704,10 +764,13 @@
 <entity>
 <eorder>12</eorder>
 <ename>Message ID#</ename>
-<eicon>f27a</eicon>
+<eicon>mdi:counter</eicon>
 <euom></euom>
 <showstatus>0</showstatus>
 <mqttcat></mqttcat>
+<mqttdiag>1</mqttdiag>
+<mqttsc>total_increasing</mqttsc>
+<mqttdp>0</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
@@ -723,10 +786,13 @@
 <entity>
 <eorder>12</eorder>
 <ename>Device Type</ename>
-<eicon>f059</eicon>
+<eicon>mdi:chip</eicon>
 <euom></euom>
 <showstatus>1</showstatus>
 <mqttcat>Ignore</mqttcat>
+<mqttdiag>0</mqttdiag>
+<mqttsc></mqttsc>
+<mqttdp>-1</mqttdp>
 <translation>
 <ttype>0</ttype>
 <tvisible>1</tvisible>
